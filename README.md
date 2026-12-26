@@ -1,19 +1,19 @@
 # Jean Paul Collazo Arguedas
 
-## Engineering Professional | Data Science | Systems Engineering
+## Systems Engineering | Digital Engineering | Data Science | Engineering Management
 
-I am an engineering professional focused on understanding complex systems and improving how they work. My background spans **data science, systems engineering, engineering management, and manufacturing systems**.
+I am a systems-oriented engineering professional working at the intersection of digital engineering, configuration management, systems architecture, and data science. I help improve the integrity, traceability, reliability, and performance of complex technical and operational systems.
 
-I combine analytical methods with engineering judgment to turn technical and operational questions into clearer decisions, better processes, and more resilient systems. My work ranges from machine learning and database design to systems architecture, requirements engineering, process improvement, and decision-support visualization.
+My experience spans aerospace digital engineering, configuration and release management, systems analysis, manufacturing, operations technology, and engineering management. I use Python, SQL, machine learning, data visualization, APIs, databases, and process-improvement methods to turn complex problems into reliable, measurable outcomes.
 
 ### What I bring
 
-- A systems perspective for connecting people, processes, technologies, and outcomes
-- Data analysis, statistical modeling, machine learning, and visualization
-- Database systems, distributed applications, APIs, and data pipelines
-- Systems architecture, requirements engineering, and technical documentation
-- Lean manufacturing, quality improvement, supply-chain analysis, and Six Sigma methods
-- Engineering project thinking: clarifying problems, evaluating trade-offs, and communicating results
+- Configuration management, release assurance, and engineering baselines
+- Requirements traceability, verification, validation, and technical documentation
+- Digital engineering and systems architecture for complex technical systems
+- Data science, machine learning, databases, and decision-support visualization
+- Manufacturing systems, Lean/Six Sigma, process improvement, and operations analytics
+- Cross-functional coordination and translation of business needs into technical solutions
 
 ### Selected work
 
@@ -28,11 +28,11 @@ I combine analytical methods with engineering judgment to turn technical and ope
 
 ### Technical toolkit
 
-`Python` `SQL` `Pandas` `scikit-learn` `Jupyter` `Power BI` `FastAPI` `PostgreSQL` `MongoDB` `Redis` `Docker` `Data Visualization` `Machine Learning` `Systems Architecture` `Requirements Engineering` `Lean/Six Sigma`
+`Python` `SQL` `Pandas` `scikit-learn` `Jupyter` `Power BI` `FastAPI` `PostgreSQL` `MongoDB` `Redis` `Docker` `Data Visualization` `Machine Learning` `Systems Architecture` `Requirements Engineering` `Configuration Management` `Lean/Six Sigma`
 
 ### Background and current interests
 
-My academic and professional path connects engineering management, manufacturing systems, data science, and systems engineering. I am especially interested in analytics-driven engineering decisions, digital transformation, intelligent manufacturing, resilient operations, and the design of systems that create measurable value.
+My academic and professional path connects engineering management, systems engineering, data science, manufacturing, and operations technology. I am especially interested in digital engineering, analytics-driven engineering decisions, intelligent manufacturing, resilient operations, and the responsible use of data and AI in complex systems.
 
 ### Connect
 
