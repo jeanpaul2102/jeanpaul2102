@@ -34,6 +34,10 @@ My experience spans aerospace digital engineering, configuration and release man
 
 My academic and professional path connects engineering management, systems engineering, data science, manufacturing, and operations technology. I am especially interested in digital engineering, analytics-driven engineering decisions, intelligent manufacturing, resilient operations, and the responsible use of data and AI in complex systems.
 
+### Writing
+
+- [From Data to the Factory Floor: A Systems Engineering View of Smart Manufacturing](https://www.linkedin.com/pulse/from-data-factory-floor-systems-engineering-view-collazo-arguedas-3ngac/) - Connecting data science, experimental design, simulation, configuration management, and systems engineering for smart manufacturing.
+
 ### Connect
 
 - [Portfolio](https://jeanpaul2102.github.io/)
