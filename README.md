@@ -40,5 +40,4 @@ My academic and professional path connects engineering management, systems engin
 
 ### Connect
 
-- [Portfolio](https://jeanpaul2102.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/jeanpaulcollazo/)
