@@ -25,6 +25,7 @@ My experience spans aerospace digital engineering, configuration and release man
 | [Michelin Supply Chain Analytics](https://github.com/jeanpaul2102/Michelin-Supply-Chain-Analytics) | Supply-chain strategy, KPIs, risk, and dashboarding |
 | [Intel Fab Lean Analysis](https://github.com/jeanpaul2102/Intel-Fab-Lean-Analysis) | Cycle time, queues, yield, defects, downtime, and continuous improvement |
 | [Knowledge Discovery](https://github.com/jeanpaul2102/knowledgediscovery) | Data visualization and knowledge discovery for engineering managers |
+| [Smart Manufacturing Robotic Workcell](https://github.com/jeanpaul2102/smart-manufacturing-robotic-workcell) | CSUN automation lab workcell demonstrating robotic automation, cyber-physical systems, digital integration, and systems engineering; [watch the embedded video preview](https://jeanpaul2102.github.io/smart-manufacturing-robotic-workcell/) |
 
 ### Technical toolkit
 
